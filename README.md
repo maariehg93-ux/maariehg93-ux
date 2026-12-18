@@ -30,7 +30,7 @@ Building data-driven solutions that connect **analytics, logistics, and software
 
 ### Featured Project
 - 🔍 **[login-anomaly-detector](https://github.com/maariehg93-ux/login-anomaly-detector)** — Automated detection of suspicious login attempts using **Python, Pandas, and Matplotlib**, with rule-based filtering, CSV export, summary visualization, and bilingual documentation (`EN` / `ES`).
-
+- 🖥️ **[data-structures-integrative-app](https://github.com/maariehg93-ux/data-structures-integrative-app)** — Password-protected (`FINAL`) desktop launcher built with **Python** and **Tkinter** integrating OOP, linear data structures (Stack, Queue, List), and a Binary Search Tree (**BST**) into a custom pastel interface.
 ---
 
 ### Currently Building & Roadmap
