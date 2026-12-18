@@ -28,8 +28,9 @@ Construyendo soluciones basadas en datos que conectan **analítica, logística y
 
 ---
 
-### Proyecto Destacado
+### Proyectos Destacados
 - 🔍 **[login-anomaly-detector](https://github.com/maariehg93-ux/login-anomaly-detector)** — Detección automatizada de intentos de inicio de sesión sospechosos con **Python, Pandas y Matplotlib**, incluyendo filtros por reglas, exportación a CSV, gráfico resumen y documentación bilingüe (`EN` / `ES`).
+- 🖥️ **[data-structures-integrative-app](https://github.com/maariehg93-ux/data-structures-integrative-app)** — Menú lanzador de escritorio protegido con contraseña (`FINAL`) desarrollado en **Python** y **Tkinter**, que integra POO, estructuras lineales (Pila, Cola y Lista) y un Árbol Binario de Búsqueda (**BST**) en una interfaz pastel personalizada.
 
 ---
 
