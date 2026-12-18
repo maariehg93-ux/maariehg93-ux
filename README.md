@@ -34,7 +34,7 @@ Building data-driven solutions that connect **analytics, logistics, and software
 ---
 
 ### Currently Building & Roadmap
-- 🖥️ **Data Structures Integrative App** — Desktop GUI application built with `Python` & `Tkinter`
+- ~~🖥️ **Data Structures Integrative App** — Desktop GUI application built with `Python` & `Tkinter`~~ ✅
 - 💄 **Personal Inventory Catalog** — Retro-styled desktop app using `Python`, `Tkinter`, `Pillow` & `SQLite`
 - 📊 **International Logistics & Delivery Dashboard** — End-to-end `Power BI` & `DAX` dashboard built from scratch with synthetic supply chain data (*OTD %, Lead Time, Freight Costs*)
 - 🤖 **Shipment Delay Prediction** — Supervised Machine Learning (`scikit-learn`)
