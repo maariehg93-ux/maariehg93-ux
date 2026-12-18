@@ -35,12 +35,11 @@ Construyendo soluciones basadas en datos que conectan **analítica, logística y
 ---
 
 ### En Construcción y Hoja de Ruta
-- 🖥️ **Aplicación Integradora de Estructura de Datos** — Interfaz gráfica de escritorio desarrollada con `Python` y `Tkinter`
+- ~~🖥️ **Aplicación Integradora de Estructura de Datos** — Interfaz gráfica de escritorio desarrollada con `Python` y `Tkinter`~~ ✅
 - 💄 **Catálogo de Inventario Personal** — App de escritorio con estilo retro usando `Python`, `Tkinter`, `Pillow` y `SQLite`
 - 📊 **Tablero de Logística Internacional y Entregas** — Dashboard completo en `Power BI` y `DAX` construido desde cero con datos ficticios de cadena de suministro (*OTD %, Lead Time, Costos de Flete*)
 - 🤖 **Predicción de Retrasos en Envíos** — Machine Learning supervisado (`scikit-learn`)
 - 🧩 **Segmentación de Clientes / Rutas** — Agrupamiento no supervisado (`K-Means`)
-
 ---
 
 ### Tecnologías y Herramientas
